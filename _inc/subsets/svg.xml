@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+   <formatVersion>7</formatVersion>
+
+   <view name="system">
+      <image name="logo">
+         <path>./systems/${system.theme}.svg</path>
+         <origin>0.5 0.5</origin>
+         <pos>0.5 0.305</pos>
+         <maxSize>0.66 0.18</maxSize>
+         <zIndex>20</zIndex>
+      </image>
+   </view>
+</theme>

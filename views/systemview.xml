@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+   <formatVersion>7</formatVersion>
+
+   <view name="system">
+      <helpsystem name="help">
+         <visible>false</visible>
+         <pos>1 1</pos>
+         <fontSize>0 0</fontSize>
+      </helpsystem>
+
+      <image name="background" extra="true">
+         <path>${dmgBackground}</path>
+         <origin>0 0</origin>
+         <pos>0 0</pos>
+         <size>1 1</size>
+         <zIndex>0</zIndex>
+      </image>
+
+      <text name="logoText">
+         <fontPath>${dmgFont}</fontPath>
+         <fontSize>0.095</fontSize>
+         <forceUppercase>true</forceUppercase>
+         <alignment>center</alignment>
+         <verticalAlignment>center</verticalAlignment>
+         <pos>0.16 0.19</pos>
+         <size>0.68 0.22</size>
+         <color>${dmgDark}</color>
+         <zIndex>20</zIndex>
+      </text>
+
+      <carousel name="systemcarousel">
+         <type>horizontal</type>
+	 <instant>true</instant>
+	 <animationTicks>0</animationTicks>
+         <origin>0 0</origin>
+         <pos>0.125 0.17</pos>
+         <size>0.75 0.27</size>
+         <color>00000000</color>
+         <logoSize>0.62 0.18</logoSize>
+         <logoScale>1</logoScale>
+         <maxLogoCount>1</maxLogoCount>
+         <logoAlignment>center</logoAlignment>
+         <zIndex>10</zIndex>
+      </carousel>
+
+      <text name="system-prompt" extra="true">
+         <text>Push A Button</text>
+         <fontPath>${dmgFont}</fontPath>
+         <fontSize>0.055</fontSize>
+         <forceUppercase>false</forceUppercase>
+         <alignment>center</alignment>
+         <verticalAlignment>center</verticalAlignment>
+         <pos>0.22 0.53</pos>
+         <size>0.56 0.08</size>
+         <color>${dmgDark}</color>
+         <zIndex>20</zIndex>
+      </text>
+
+      <text name="systemInfo">
+         <fontPath>${dmgFont}</fontPath>
+         <fontSize>0.033</fontSize>
+         <forceUppercase>false</forceUppercase>
+         <alignment>center</alignment>
+         <verticalAlignment>center</verticalAlignment>
+         <pos>0.25 0.63</pos>
+         <size>0.5 0.055</size>
+         <color>${dmgDark}</color>
+         <backgroundColor>00000000</backgroundColor>
+         <zIndex>20</zIndex>
+      </text>
+
+      <text name="licensed-copy" extra="true">
+         <text>LICENSED  BY  NINTENDO</text>
+         <fontPath>${arcadeFont}</fontPath>
+         <fontSize>0.07</fontSize>
+         <alignment>center</alignment>
+         <verticalAlignment>center</verticalAlignment>
+         <pos>0.14 0.82</pos>
+         <size>0.72 0.08</size>
+         <color>${dmgDark}</color>
+         <zIndex>20</zIndex>
+      </text>
+
+      <image name="dmg-overlay" extra="true">
+         <path>${dmgOverlay}</path>
+         <origin>0 0</origin>
+         <pos>0 0</pos>
+         <size>1 1</size>
+         <zIndex>50</zIndex>
+      </image>
+   </view>
+</theme>

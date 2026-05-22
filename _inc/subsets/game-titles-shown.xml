@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+   <formatVersion>7</formatVersion>
+
+   <view name="grid">
+      <text name="md_name">
+         <visible>true</visible>
+         <fontPath>${dmgFont}</fontPath>
+         <fontSize>0.055</fontSize>
+         <forceUppercase>false</forceUppercase>
+         <alignment>center</alignment>
+         <verticalAlignment>center</verticalAlignment>
+         <pos>0.125 0.045</pos>
+         <size>0.75 0.08</size>
+         <color>${dmgDark}</color>
+         <zIndex>30</zIndex>
+      </text>
+
+      <text name="gridtile">
+         <pos>1 1</pos>
+         <size>0 0</size>
+         <fontSize>0.0001</fontSize>
+         <color>00000000</color>
+         <backgroundColor>00000000</backgroundColor>
+      </text>
+
+      <text name="gridtile_selected">
+         <pos>1 1</pos>
+         <size>0 0</size>
+         <fontSize>0.0001</fontSize>
+         <color>00000000</color>
+         <backgroundColor>00000000</backgroundColor>
+      </text>
+   </view>
+</theme>

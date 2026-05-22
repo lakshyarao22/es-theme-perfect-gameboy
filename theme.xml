@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme defaultView="grid">
+   <formatVersion>7</formatVersion>
+
+   <variables>
+      <dmgFont>./fonts/Gbboot-ALpM.ttf</dmgFont>
+      <menuFont>./fonts/LowresPixel-Regular.otf</menuFont>
+      <arcadeFont>./fonts/ARCADECLASSIC.TTF</arcadeFont>
+      <dmgBackground>./art/backgrounds/Background.png</dmgBackground>
+      <dmgOverlay>./art/overlays/GB_NoGrid_640.png</dmgOverlay>
+      <dmgGreen>9BBC0F</dmgGreen>
+      <dmgDark>0E380A</dmgDark>
+      <dmgDim>0E380AAA</dmgDim>
+   </variables>
+
+   <include>./views/systemview.xml</include>
+   <include>./views/gamelist.xml</include>
+
+   <subset name="game-titles" displayName="Game Titles">
+      <include name="hidden" displayName="Hidden">./_inc/subsets/game-titles-hidden.xml</include>
+      <include name="shown" displayName="Shown">./_inc/subsets/game-titles-shown.xml</include>
+   </subset>
+
+  <subset name="logo-style" displayName="Logo Style">
+      <include name="hidden" displayName="Text">./_inc/subsets/text.xml</include>
+      <include name="shown" displayName="SVG">./_inc/subsets/svg.xml</include>
+  </subset>
+
+   <view name="menu">
+      <menuBackground name="menubg">
+         <color>0E380A</color>
+      </menuBackground>
+      <menuText name="menutext,menutitle">
+         <fontPath>${menuFont}</fontPath>
+         <fontSize>0.036</fontSize>
+         <color>9BBC0F</color>
+         <selectedColor>0E380A</selectedColor>
+         <selectorColor>9BBC0F</selectorColor>
+         <separatorColor>9BBC0F55</separatorColor>
+      </menuText>
+      <menuText name="menufooter,menutextsmall">
+         <fontPath>${menuFont}</fontPath>
+         <fontSize>0.026</fontSize>
+         <color>9BBC0FAA</color>
+      </menuText>
+   </view>
+</theme>

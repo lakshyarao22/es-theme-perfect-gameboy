@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+   <formatVersion>7</formatVersion>
+
+   <view name="basic,detailed,video,grid">
+      <helpsystem name="help">
+         <visible>false</visible>
+         <pos>1 1</pos>
+         <fontSize>0 0</fontSize>
+      </helpsystem>
+
+      <image name="background" extra="true">
+         <path>${dmgBackground}</path>
+         <origin>0 0</origin>
+         <pos>0 0</pos>
+         <size>1 1</size>
+         <zIndex>0</zIndex>
+      </image>
+
+      <textlist name="gamelist">
+         <visible>false</visible>
+         <pos>1 1</pos>
+         <size>0 0</size>
+         <fontPath>${dmgFont}</fontPath>
+      </textlist>
+
+      <text name="logoText,md_name,md_description,md_lbl_rating,md_lbl_releasedate,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_gametime,md_developer,md_publisher,md_genre,md_players,md_playcount,md_gametime,md_spacer">
+         <visible>false</visible>
+         <fontPath>${dmgFont}</fontPath>
+         <color>${dmgDark}</color>
+      </text>
+
+      <datetime name="md_releasedate,md_lastplayed">
+         <visible>false</visible>
+      </datetime>
+
+      <rating name="md_rating">
+         <visible>false</visible>
+      </rating>
+
+      <image name="md_image,md_marquee,md_thumbnail,md_media_bezel,md_media_screen,help-favorite,help-launch">
+         <visible>false</visible>
+      </image>
+
+      <video name="md_video">
+         <visible>false</visible>
+         <showSnapshotDelay>false</showSnapshotDelay>
+         <showSnapshotNoVideo>false</showSnapshotNoVideo>
+      </video>
+
+      <image name="dmg-overlay" extra="true">
+         <path>${dmgOverlay}</path>
+         <origin>0 0</origin>
+         <pos>0 0</pos>
+         <size>1 1</size>
+         <zIndex>50</zIndex>
+      </image>
+   </view>
+
+   <view name="grid">
+      <imagegrid name="gamegrid">
+         <pos>0.130 0.030</pos>
+         <size>0.75 0.90</size>
+         <margin>0 0</margin>
+         <padding>0 0 0 0</padding>
+         <autoLayout>1 1</autoLayout>
+         <autoLayoutSelectedZoom>1.0</autoLayoutSelectedZoom>
+         <centerSelection>true</centerSelection>
+         <animateSelection>false</animateSelection>
+         <scrollDirection>vertical</scrollDirection>
+         <scrollLoop>true</scrollLoop>
+         <zIndex>10</zIndex>
+      </imagegrid>
+
+      <gridtile name="default">
+         <backgroundColor>00000000</backgroundColor>
+         <backgroundCornerSize>0 0</backgroundCornerSize>
+         <selectionMode>image</selectionMode>
+         <padding>0 0</padding>
+         <imageColor>FFFFFFFF</imageColor>
+         <zIndex>10</zIndex>
+      </gridtile>
+
+      <gridtile name="selected">
+         <backgroundColor>00000000</backgroundColor>
+         <imageColor>FFFFFFFF</imageColor>
+         <zIndex>10</zIndex>
+      </gridtile>
+
+      <image name="md_image">
+         <visible>true</visible>
+         <origin>0.5 0.5</origin>
+         <pos>0.5 0.475</pos>
+         <maxSize>0.75 0.90</maxSize>
+         <zIndex>9</zIndex>
+      </image>
+
+      <text name="md_name">
+         <visible>false</visible>
+         <fontPath>${dmgFont}</fontPath>
+         <fontSize>0.055</fontSize>
+         <forceUppercase>false</forceUppercase>
+         <alignment>center</alignment>
+         <verticalAlignment>center</verticalAlignment>
+         <pos>0.125 0.045</pos>
+         <size>0.75 0.08</size>
+         <color>00000000</color>
+         <backgroundColor>00000000</backgroundColor>
+         <zIndex>30</zIndex>
+      </text>
+   </view>
+</theme>
