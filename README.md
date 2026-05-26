@@ -32,6 +32,7 @@ You can use [ES logo changer](https://github.com/Jason3x/ES-screen-changer-scrip
 You can also use extras/logo.bmp to replace the boot logo.
 
 ## Special thanks
+- https://github.com/Jeltr0n/Retro-Overlays for overlay.
 - https://www.youtube.com/@TechDweeb for inspiration.
 - https://www.youtube.com/@Blogoodf for inspiration.
 - ChatGPT Codex for help.
