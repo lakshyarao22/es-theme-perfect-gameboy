@@ -11,7 +11,7 @@
 
 
 ## Before you begin
-This theme is designed to be used with 4:3 aspect ratio handhelds.
+This theme is designed to be used with 3:2 aspect ratio handhelds.
 
 ## Installation
 Just download the zip file and extract it and copy the folder in themes folder.
